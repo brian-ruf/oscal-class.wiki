@@ -1,7 +1,5 @@
 # Publishing to PyPI
 
-_INTENDED FOR INTERNAL USE_
-
 Releases are published automatically to [PyPI](https://pypi.org/project/oscal/) via GitHub Actions when a GitHub Release is created. No manual upload steps are required.
 
 ## Prerequisites (one-time setup)
