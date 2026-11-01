@@ -11,17 +11,16 @@ Releases are published automatically to [PyPI](https://pypi.org/project/oscal/) 
 
 ### 1. Update the version
 
-In `pyproject.toml`, bump the version number following [Semantic Versioning](https://semver.org/):
+In `oscal/_version.py`, bump the version number following [Semantic Versioning](https://semver.org/):
 
-```toml
-[project]
-version = "X.Y.Z"
+```python
+__version__ = "X.Y.Z"
 ```
 
 ### 2. Commit and push your release branch
 
 ```bash
-git add pyproject.toml
+git add oscal/_version.py
 git commit -m "Bump version to vX.Y.Z"
 git push
 ```
